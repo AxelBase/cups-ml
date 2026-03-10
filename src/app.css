@@ -1,0 +1,48 @@
+/* app.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+  --brand-main: #231A24; /* Your Steel Blue HEX */
+  --brand-accent: #4a3b4d; 
+  --brand-light: #f4f4f9;
+  --text-main: #231A24;
+  --transition-smooth: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--brand-light);
+  color: var(--text-main);
+  overflow-x: hidden;
+  padding-bottom: 80px; /* Space for fixed footer */
+}
+
+/* Smooth Scrolling for Nav Links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Bubbly Card Style */
+.card {
+  border: none;
+  border-radius: 2rem;
+  box-shadow: 0 10px 30px rgba(35, 26, 36, 0.08);
+  transition: var(--transition-smooth);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(35, 26, 36, 0.12);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--brand-main);
+  border-radius: 10px;
+}
